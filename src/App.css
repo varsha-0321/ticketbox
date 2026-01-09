@@ -1,0 +1,20 @@
+.auth-container{
+    background-color:#f54236;
+    height: 100vh;
+}
+.auth-inner-container{
+    padding: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.loginbutton{
+    background-color:#f54236!important;
+    border: none!important;
+    width: 100%;
+}
+.logoutbutton{
+    background-color:#f54236!important;
+    border: none!important;
+   
+}
